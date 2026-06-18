@@ -5,6 +5,8 @@ from flask import Flask, request, jsonify
 from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 # Load environment variables
 load_dotenv()
 

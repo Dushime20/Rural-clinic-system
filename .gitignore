@@ -10,8 +10,6 @@ build/
 .dart_tool/flutter_build/
 
 # ── Environment / secrets — NEVER commit ──────────────────────────────────────
-.env
-.env.local
 .env.*.local
 
 # ── Logs ──────────────────────────────────────────────────────────────────────
@@ -24,7 +22,6 @@ npm-debug.log*
 Thumbs.db
 
 # ── Editor ────────────────────────────────────────────────────────────────────
-.vscode/
 .idea/
 *.iml
 
@@ -56,3 +53,4 @@ admin_dashboard/dist/
 ai_health_companion_backend/uploads/*
 !ai_health_companion_backend/uploads/.gitkeep
 ai_health_companion_backend/models/v*/
+config.bat
